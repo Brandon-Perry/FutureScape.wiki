@@ -68,3 +68,6 @@ https://wireframe.cc/QX6QAa
 User/:id page
 https://wireframe.cc/Wup9eX
 
+Create event page
+https://wireframe.cc/nJHSDb
+
